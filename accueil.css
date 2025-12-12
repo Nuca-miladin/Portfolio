@@ -1,0 +1,26 @@
+::-webkit-scrollbar {
+    width: 12px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background:  rgb(46, 43, 226);
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: rgba(56, 79, 206, 0.804);
+}
+
+  .bloc {
+    width: 800px;
+    height: 570px;
+    background-color: #2f52b3b4;
+    margin: 0 auto;
+    margin-top: 1%;
+  }
+  H1, p, H3, H2 {
+    margin: 1%;
+  }
+  
+  .p {
+    margin-left: 20%;
+  }

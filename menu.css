@@ -1,0 +1,124 @@
+.Menu {
+    background-color: #2f52b3b4;
+    font-weight: bold;
+    font-family: 'Trebuchet MS';
+    width: 99%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.BoutonMenu {
+    width: 140px;
+    height: 45px;
+    border: none;
+    font-size: 12px;
+    font-family: 'Trebuchet MS';
+    font-weight: bold;
+    background-color: rgb(103, 166, 255);
+    margin: 10px;
+}
+
+.BoutonMenu:hover {
+    background-color: rgb(71, 238, 250);
+}
+
+
+.Bouton {
+    background-color: rgb(8, 148, 27);
+    width: 160px;
+    height: 45px;
+    border: none;
+    font-size: 12px;
+    font-family: 'Trebuchet MS';
+    font-weight: bold;
+    margin: 10px;
+}
+
+
+
+@media screen and (max-width: 900px) {
+    .bloc {
+      width: 90%;
+    }
+    .menuUwU {
+      width: 99%;
+    }
+    .BoutonLOL {
+        width: 100%;
+    }
+    embed {
+        width: 90%;
+    }
+    .menuVeille {
+        width: 99%;
+    }
+    .BoutonVeille {
+        width: 100%;
+    }
+    .menuProjet {
+        width: 99%;
+    }
+    .BoutonProjet {
+        width: 100%;
+    }
+    #Projet {
+        width: 30%;
+    }
+    .bloc {
+        width: 90%;
+    }
+      .menu {
+        width: 99%;
+    }
+      .Bouton {
+          width: 100%;
+    }
+    #center {
+        margin-left: 10%;
+    }
+    .images {
+        width: 80%;
+        height: 100%;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .bloc {
+      width: 90%;
+    }
+    .menuUwU {
+      width: 99%;
+    }
+    .BoutonLOL {
+        width: 100%;
+    }
+    embed {
+        width: 90%;
+    }
+    .menuVeille {
+        width: 99%;
+    }
+    .BoutonVeille {
+        width: 100%;
+    }
+    .menuProjet {
+        width: 99%;
+    }
+    .BoutonProjet {
+        width: 100%;
+    }
+    #Projet {
+        width: 30%;
+    }
+    .bloc {
+        width: 90%;
+    }
+      .menu {
+        width: 99%;
+    }
+      .Bouton {
+          width: 100%;
+    }
+}
